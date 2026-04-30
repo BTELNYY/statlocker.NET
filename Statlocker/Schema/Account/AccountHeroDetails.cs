@@ -1,6 +1,6 @@
 ﻿using Newtonsoft.Json;
 
-namespace Statlocker.Schema
+namespace Statlocker.Schema.Account
 {
     public class AccountHeroDetails
     {

@@ -1,7 +1,7 @@
 ﻿using Newtonsoft.Json;
 using System;
 
-namespace Statlocker.Schema
+namespace Statlocker.Schema.Account
 {
     public class AccountResponse
     {
@@ -93,9 +93,9 @@ namespace Statlocker.Schema
         public AccountHeroDetails[] MostPlayedHeroes { get; set; }
 
         [JsonProperty("playstyleScores")]
-        public AccountPlaystyleScores PlaystyleScores { get; set; }
+        public PlaystyleScores PlaystyleScores { get; set; }
 
         [JsonProperty("rawPlaystyleScores")]
-        public AccountPlaystyleScores RawPlaystyleScores { get; set; }
+        public PlaystyleScores RawPlaystyleScores { get; set; }
     }
 }

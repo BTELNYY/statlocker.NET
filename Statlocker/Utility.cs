@@ -1,5 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
 using System.Linq;
 using System.Net.Http.Headers;
 
@@ -20,8 +19,11 @@ namespace Statlocker
             IEnumerable<string> result;
             foreach (string possibleValue in possible)
             {
-                result = headers.GetValues(possibleValue);
-                if (result == null || result.Count() == 0)
+                if (!headers.TryGetValues(possibleValue, out result))
+                {
+                    continue;
+                }
+                if (result == null || !result.Any())
                 {
                     continue;
                 }
@@ -43,8 +45,11 @@ namespace Statlocker
             IEnumerable<string> result;
             foreach (string possibleValue in possible)
             {
-                result = headers.GetValues(possibleValue);
-                if (result == null || result.Count() == 0)
+                if (!headers.TryGetValues(possibleValue, out result))
+                {
+                    continue;
+                }
+                if (result == null || !result.Any())
                 {
                     continue;
                 }

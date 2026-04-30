@@ -2,7 +2,7 @@
 
 namespace Statlocker.Schema
 {
-    public class AccountPlaystyleScores
+    public class PlaystyleScores
     {
         [JsonProperty("Damage Dealer")]
         public double DamageDealer { get; set; }
